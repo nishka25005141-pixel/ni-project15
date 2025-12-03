@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Radiance Beauty Salon</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin:0; padding:0; line-height:1.6; }
+    header { background:#d63384; color:#fff; padding:1rem; text-align:center; }
+    nav a { color:#fff; margin:0 1rem; text-decoration:none; font-weight:bold; }
+    section { padding:2rem; }
+    h2 { color:#d63384; }
+    .hero { background:#fce4ec; text-align:center; padding:3rem 1rem; }
+    .hero h1 { margin-bottom:1rem; }
+    .btn { display:inline-block; padding:0.6rem 1.2rem; background:#d63384; color:#fff; border-radius:5px; text-decoration:none; }
+    .services { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:1rem; }
+    .card { background:#f8f9fa; padding:1rem; border-radius:8px; box-shadow:0 2px 5px rgba(0,0,0,0.1); }
+    form { max-width:400px; margin:auto; display:grid; gap:1rem; }
+    input, select, textarea { padding:0.5rem; border:1px solid #ccc; border-radius:5px; }
+    .gallery { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:1rem; }
+    .gallery img { width:100%; border-radius:8px; }
+    footer { background:#d63384; color:#fff; text-align:center; padding:1rem; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Radiance Beauty Salon</h1>
+  <nav>
+    <a href="#services">Services</a>
+    <a href="#booking">Book Online</a>
+    <a href="#gallery">Gallery</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Glow Inside & Out</h1>
+  <p>Experience luxury treatments that rejuvenate your body and spirit.</p>
+  <a href="#booking" class="btn">Book Now</a>
+</section>
+
+<section id="services">
+  <h2>Our Services</h2>
+  <div class="services">
+    <div class="card">
+      <h3>Hair Styling</h3>
+      <p>Trendy cuts, coloring, and treatments to keep your hair healthy and stylish.</p>
+    </div>
+    <div class="card">
+      <h3>Facials & Skin Care</h3>
+      <p>Deep cleansing facials, anti-aging treatments, and glowing skin therapies.</p>
+    </div>
+    <div class="card">
+      <h3>Massage Therapy</h3>
+      <p>Relaxing massages to relieve stress and rejuvenate your body.</p>
+    </div>
+  </div>
+</section>
+
+<section id="booking">
+  <h2>Online Booking</h2>
+  <form id="bookingForm">
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="email" placeholder="Your Email" required>
+    <select name="service" required>
+      <option value="">Select Service</option>
+      <option>Hair Styling</option>
+      <option>Facial & Skin Care</option>
+      <option>Massage Therapy</option>
+    </select>
+    <input type="date" name="date" required>
+    <textarea name="notes" placeholder="Special requests"></textarea>
+    <button type="submit" class="btn">Submit Booking</button>
+  </form>
+</section>
+
+<section id="gallery">
+  <h2>Before & After Gallery</h2>
+  <div class="gallery">
+    <img src="https://media.istockphoto.com/id/1465251228/photo/demonstration-and-comparison-of-hair-before-and-after-treatment-straightening-and-styling.jpg?s=612x612&w=0&k=20&c=gKFkT2iqqnHVipbuUUr6TvU7OyO628uMqfLFvkU-VJU=" alt="Before and After 1">
+    <img src="https://static.wixstatic.com/media/8d9164_e33df69d18ce45538b67865ccdeb69fd~mv2.png/v1/fill/w_560,h_406,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/8d9164_e33df69d18ce45538b67865ccdeb69fd~mv2.png" alt="Before and After 2">
+    
+  </div>
+</section>
+
+<footer>
+  <p>&copy; <span id="year"></span> Radiance Beauty Salon | Contact: info@radiance.com</p>
+</footer>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+  document.getElementById("bookingForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    alert("Thank you for booking! We will contact you soon.");
+  });
+</script>
+
+</body>
+</html>
